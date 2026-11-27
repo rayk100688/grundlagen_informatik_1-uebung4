@@ -1,0 +1,9 @@
+def TempTabelle (start_F, ziel_F, schrittw):
+    print("_________")
+    print("|°F |°C |")
+    print("---------")
+    i=start_F
+    while i<=ziel_F:
+        print(f"|{i:3.0f}|{(5/9*(i-32)):3.0f}|")
+        i=i+schrittw
+    print("---------")
