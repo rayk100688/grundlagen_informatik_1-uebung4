@@ -64,8 +64,7 @@ a) Schreiben Sie eine Funktion, die zwei nicht-negative Integer
 (Funktionsargument) miteinander multipliziert und das Produkt als 
 Funktionswert zurückgibt!
 
-b)  Schreiben Sie eine Funktion, die zwei nicht-negative Integer 
-(Funktionsargument) miteinander multipliziert und das Produkt als 
-Funktionswert zurückgibt!
+b)  Schreiben Sie eine Funktion, die unter Verwendung der Funktion aus 
+Aufgabe 1) die Multiplikation zweier beliebiger Integer realisiert.
     
     
