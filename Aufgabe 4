@@ -7,3 +7,4 @@ def TempTabelle (start_F, ziel_F, schrittw):
         print(f"|{i:3.0f}|{(5/9*(i-32)):3.0f}|")
         i=i+schrittw
     print("---------")
+
