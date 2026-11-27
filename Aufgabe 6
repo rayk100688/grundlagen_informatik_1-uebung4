@@ -1,0 +1,6 @@
+def quersumme (zahl):
+    ergebnis=0
+    while zahl: # bool kann auf zahlen gemappt werden, 0 wird automatisch "false"
+        ergebnis=ergebnis+zahl%10
+        zahl=zahl//10
+    return ergebnis
