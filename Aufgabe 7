@@ -1,0 +1,12 @@
+def zahl_gespiegelt (zahl):
+    i=0
+    originalzahl=zahl
+    ergebnis=0
+    while zahl:
+        i=i+1
+        zahl=zahl//10
+    while originalzahl:
+        i=i-1
+        ergebnis=ergebnis+(originalzahl%10)*10**i
+        originalzahl=originalzahl//10      
+    return ergebnis
