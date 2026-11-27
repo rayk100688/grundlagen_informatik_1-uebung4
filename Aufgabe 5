@@ -1,0 +1,20 @@
+def dreieck (hoehe):
+    i=1
+    while i<=hoehe:
+        print('*'*i)
+        i=i+1
+def dreieck_mittig (hoehe):
+    i=1
+    while i<=hoehe:
+        print(' '*(hoehe-i)+'*'*(i*2-1)+' '*(hoehe-i))
+        i=i+1
+def dreieck_hohl (hoehe):
+    i=1
+    while i<hoehe:
+        if i==1:
+            print(' '*(hoehe-i)+'*'+' '*(hoehe-i))
+            i=i+1
+        else:
+            print(' '*(hoehe-i)+'*'+' '*(i*2-3)+'*'+' '*(hoehe-i))
+            i=i+1
+    print('*'*(hoehe*2-1))
