@@ -1,0 +1,17 @@
+def multiplikation_ohne_mal (faktor1, faktor2):
+    ergebnis=0
+    while faktor2:
+        ergebnis=ergebnis+faktor1
+        faktor2=faktor2-1
+    return ergebnis
+def multiplikation_beliebiger_int (faktor1, faktor2):
+    ergebnis=0
+    if faktor1<0 and faktor2>=0:
+        ergebnis=(-1)*multiplikation_ohne_mal((faktor1**2)**0.5,faktor2)
+    elif faktor1>=0 and faktor2<0:
+        ergebnis=(-1)*multiplikation_ohne_mal(faktor1,(faktor2**2)**0.5)
+    elif faktor1<0 and faktor2<0:
+        ergebnis=multiplikation_ohne_mal((faktor1**2)**0.5,(faktor2**2)**0.5)
+    else:
+        ergebnis=multiplikation_ohne_mal(faktor1,faktor2)
+    return ergebnis
